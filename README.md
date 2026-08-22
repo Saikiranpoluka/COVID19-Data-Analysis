@@ -1,27 +1,72 @@
 # 🦠 COVID-19 Global Health Data Analysis
 
-## 📝 Project Overview
-This project focuses on analyzing global COVID-19 data to extract meaningful insights regarding infection, recovery, and fatality rates. Using Python and Pandas, I cleaned and explored the dataset to understand how the pandemic impacted different World Health Organization (WHO) regions.
+> A Python-based exploratory analysis of global COVID-19 data covering cases, recoveries, deaths, active cases, and WHO regional patterns.
 
-## 📊 Dataset
-The dataset (`covid data set.csv`) contains global metrics on the pandemic. 
-* **Key Features:** Country/Region, Confirmed Cases, Deaths, Recovered, Active Cases, WHO Region, and 1-week percentage increases.
+## Overview
 
-## 🛠️ Tools & Libraries Used
-* **Python 3**
-* **Pandas & NumPy**: For data manipulation and metric engineering.
-* **Matplotlib & Seaborn**: For statistical visualization and correlation analysis.
+This project demonstrates how public health data can be cleaned, transformed, aggregated, and visualized to identify descriptive patterns across countries and WHO regions.
 
-## 🚀 Key Insights & Steps Performed
-1. **Data Preprocessing:** Standardized data types across 15 distinct features and handled missing values to ensure accurate calculations.
-2. **Metric Engineering:** Calculated critical health ratios, including:
-   * `Deaths / 100 Cases` (Case Fatality Rate)
-   * `Recovered / 100 Cases`
-   * `Deaths / 100 Recovered` (Measure of outcome severity)
-3. **Correlation Analysis:** Analyzed how key metrics (Confirmed, Deaths, Recovered, Active) correlate with one another using statistical matrices.
-4. **Regional Grouping:** Aggregated data by WHO Regions to compare global outcomes and active patient counts.
+## Analytical Workflow
 
-## 💡 How to Run
-1. Clone this repository to your local machine.
-2. Ensure you have Pandas, Matplotlib, and Seaborn installed.
-3. Open `covid_analysis.ipynb` in Jupyter Notebook to view the code and visual insights.
+```text
+COVID-19 Dataset
+      ↓
+Data Cleaning & Type Validation
+      ↓
+Metric Engineering
+      ↓
+Correlation Analysis
+      ↓
+WHO Regional Aggregation
+      ↓
+Visualization & Interpretation
+```
+
+## Metrics Engineered
+
+- Deaths per 100 confirmed cases
+- Recovered per 100 confirmed cases
+- Deaths per 100 recovered cases
+- Active-case comparisons
+- One-week percentage changes
+
+## Key Analysis Areas
+
+- Standardized data across 15 features.
+- Handled missing values before analysis.
+- Compared confirmed, recovered, active, and death metrics.
+- Analyzed relationships between major numeric indicators.
+- Aggregated outcomes by WHO region.
+
+## 🛠️ Tech Stack
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## 🚀 Run Locally
+
+```bash
+git clone https://github.com/Saikiranpoluka/COVID19-Data-Analysis.git
+cd COVID19-Data-Analysis
+pip install pandas numpy matplotlib seaborn jupyter
+jupyter notebook covid_analysis.ipynb
+```
+
+## ⚠️ Interpretation Note
+
+This is an exploratory analysis of historical pandemic data. Reported ratios are descriptive statistics and should not be interpreted as causal or clinical conclusions.
+
+## 🎯 Portfolio Position
+
+This is a supporting exploratory-data-analysis project. It demonstrates foundational **Python, Pandas, data cleaning, metric engineering, correlation analysis, and visualization** skills.
+
+## 🔮 Future Improvements
+
+- Add an interactive dashboard.
+- Add time-series analysis where dated observations are available.
+- Add statistical confidence intervals.
+- Automate data validation and reporting.
